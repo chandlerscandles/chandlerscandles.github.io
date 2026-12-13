@@ -1,3 +1,3 @@
 # chandlerscandles.github.io
 
-Chandler's Candles
+The Chandler's Candles website, live at https://chandlerscandles.com/.
